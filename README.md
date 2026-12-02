@@ -1,3 +1,7 @@
+# Synthetic_Fraud_Data_Analysis
+An academic data analysis project investigating fraud detection mechanisms on synthetic financial transaction data under conditions of class imbalance and concept drift. The project covers the full pipeline from synthetic data generation and intentional data quality corruption to data cleaning via Power Query/Power BI, advanced analytical dashboards, and an 8-slide academic presentation.
+
+```
 Synthetic_Fraud_Data_Analysis/
 │
 ├── README.md
