@@ -1,0 +1,5 @@
+## Datasets
+Due to file size limits, the core datasets are hosted externally on Google Drive:
+- [fraud_dataset_standard (CSV)]()
+- [fraud_dataset_european (CSV)]()
+- [fraud_detection_raw_data (CSV)]()
